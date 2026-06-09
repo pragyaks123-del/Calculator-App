@@ -1,0 +1,76 @@
+<!doctype html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator-shell">
+      <section class="calculator">
+        <div class="calculator__topbar">
+          <span>Scientific Calculator</span>
+          <span id="mode-indicator">DEG</span>
+        </div>
+
+        <div class="calculator__display">
+          <input
+            type="text"
+            id="display"
+            value="0"
+            readonly
+            aria-label="Calculator display"
+          />
+        </div>
+
+        <div class="calculator__panel">
+          <div class="function-row">
+            <button type="button">SHIFT</button>
+            <button type="button">ALPHA</button>
+            <button type="button">MODE</button>
+            <button type="button">RAD</button>
+            <button type="button">ON</button>
+          </div>
+
+          <div class="buttons scientific-grid">
+            <button type="button">sin</button>
+            <button type="button">cos</button>
+            <button type="button">tan</button>
+            <button type="button">ln</button>
+            <button type="button">log</button>
+            <button type="button">sqrt</button>
+            <button type="button">x2</button>
+            <button type="button">x^y</button>
+            <button type="button">pi</button>
+            <button type="button">e</button>
+            <button type="button">(</button>
+            <button type="button">)</button>
+            <button type="button">C</button>
+            <button type="button">DEL</button>
+            <button type="button">%</button>
+            <button type="button">/</button>
+            <button type="button">7</button>
+            <button type="button">8</button>
+            <button type="button">9</button>
+            <button type="button">*</button>
+            <button type="button">4</button>
+            <button type="button">5</button>
+            <button type="button">6</button>
+            <button type="button">-</button>
+            <button type="button">1</button>
+            <button type="button">2</button>
+            <button type="button">3</button>
+            <button type="button">+</button>
+            <button type="button">+/-</button>
+            <button type="button">0</button>
+            <button type="button">.</button>
+            <button type="button" class="equals">=</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
